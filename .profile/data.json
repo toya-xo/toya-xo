@@ -1,17 +1,21 @@
 {
- "key": "db7c97ba",
- "stars": 2,
- "contributions": 471,
+ "key": "566ea2f9",
+ "stars": 1,
+ "contributions": 486,
  "repos": 3,
  "followers": 9,
  "languages": [
   [
-   "Java",
-   8012
+   "HTML",
+   18010
   ],
   [
-   "Lua",
-   3001
+   "Rust",
+   14758
+  ],
+  [
+   "Java",
+   8012
   ]
  ],
  "days": [
@@ -96,11 +100,15 @@
     "today": false
    },
    {
-    "c": 28,
+    "c": 31,
     "day": 14,
+    "today": false
+   },
+   {
+    "c": 10,
+    "day": 15,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -108,8 +116,8 @@
   ]
  ],
  "streak": {
-  "current": 12,
-  "longest": 12
+  "current": 13,
+  "longest": 13
  },
  "pins": [
   {
@@ -131,15 +139,6 @@
  ],
  "all": [
   {
-   "name": "AE2-AutoCrafter",
-   "url": "https://github.com/toya-xo/AE2-AutoCrafter",
-   "text": "A ComputerCraft autocrafter for AE2",
-   "fork": false,
-   "stars": 1,
-   "language": "Lua",
-   "topics": []
-  },
-  {
    "name": "InventorySwap",
    "url": "https://github.com/toya-xo/InventorySwap",
    "text": "",
@@ -154,6 +153,15 @@
     "plugin",
     "spigot"
    ]
+  },
+  {
+   "name": "autoclicker",
+   "url": "https://github.com/toya-xo/autoclicker",
+   "text": "autoclicker and macro recorder Rust + Tauri 2",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
   },
   {
    "name": "toya-xo",
