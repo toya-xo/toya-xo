@@ -1,5 +1,5 @@
 {
- "key": "adeb7150",
+ "key": "ad3842af",
  "stars": 1,
  "contributions": 521,
  "repos": 3,
@@ -112,9 +112,13 @@
    {
     "c": 3,
     "day": 23,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 24,
     "today": true
    },
-   null,
    null,
    null
   ]
