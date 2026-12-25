@@ -1,5 +1,5 @@
 {
- "key": "ad3842af",
+ "key": "1ac1718c",
  "stars": 1,
  "contributions": 521,
  "repos": 3,
@@ -117,14 +117,18 @@
    {
     "c": 0,
     "day": 24,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 25,
     "today": true
    },
-   null,
    null
   ]
  ],
  "streak": {
-  "current": 2,
+  "current": 0,
   "longest": 17
  },
  "pins": [
