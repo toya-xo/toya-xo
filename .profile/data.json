@@ -1,5 +1,5 @@
 {
- "key": "729a2acb",
+ "key": "88eb532",
  "stars": 1,
  "contributions": 521,
  "repos": 3,
@@ -107,16 +107,20 @@
    {
     "c": 0,
     "day": 29,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 30,
     "today": true
    },
-   null,
    null,
    null,
    null
   ]
  ],
  "streak": {
-  "current": 3,
+  "current": 0,
   "longest": 17
  },
  "pins": [
